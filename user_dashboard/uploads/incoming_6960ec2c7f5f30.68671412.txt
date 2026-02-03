@@ -1,0 +1,20 @@
+Saurashtra Brahmin Registration
+
+Email ID
+Photo
+Name as per Institution / Full Name
+Mobile Number
+Father Name
+Date of Birth
+Aadhar Number
+Aadhar Image
+Your origin details
+Door Number
+Street Name
+Nearby Landmark
+District / Ward
+City / Village
+Pincode
+Permanent Appointment Details in Temple and Years
+Temporary Appointment Details in Temple and Years
+Feedback
